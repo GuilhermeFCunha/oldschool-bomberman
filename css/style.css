@@ -718,6 +718,21 @@ html {
   color: var(--texto-suave);
 }
 
+.rodape__antiga {
+  flex: none;
+  margin-left: auto;
+  padding: 10px 14px;
+  border: 1px dashed var(--borda);
+  border-radius: 8px;
+  font-size: 0.88rem;
+  color: var(--faisca);
+  text-decoration: none;
+}
+
+.rodape__antiga:hover {
+  border-color: var(--faisca);
+}
+
 /* Hero: crédito da arte */
 
 .hero__arte figcaption {
@@ -1323,6 +1338,10 @@ html {
   .rodape__inner {
     flex-direction: column;
     text-align: center;
+  }
+
+  .rodape__antiga {
+    margin-left: 0;
   }
 }
 

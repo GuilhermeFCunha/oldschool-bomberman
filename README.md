@@ -2,7 +2,7 @@
 
 Projeto de estudo de HTML, CSS e JavaScript: uma landing page de pré-venda do **Super Bomberman 4** (Super Nintendo, 1996), feita como se o jogo estivesse sendo lançado agora.
 
-Esta é a segunda versão. A primeira, um site de fã com três páginas, foi minha primeira página web e continua no histórico do repositório (commit `v0.2`).
+Esta é a segunda versão. A primeira, um site de fã com três páginas, foi minha primeira página web. Ela continua guardada do jeito que era na pasta [`primeira-versao/`](primeira-versao/), com link no rodapé do site, e na tag [`v0.2`](../../tree/v0.2).
 
 ## O que tem na página
 
@@ -35,6 +35,7 @@ index.html      página única
 css/style.css   estilos
 js/main.js      contagem, menu do celular, formulário, filtro e senhas
 images/         imagens do jogo e dos personagens
+primeira-versao/ a primeira versão do site (2023), sem alterações
 ```
 
 ## Aviso
