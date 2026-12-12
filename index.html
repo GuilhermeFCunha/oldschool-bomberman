@@ -1,57 +1,471 @@
 <!DOCTYPE html>
 <html lang="pt-br">
-  <head>
-    <head>
-      <meta charset="UTF-8">
-      <title>SUPER BOMBERMAN 4</title>
-      <link rel="stylesheet" href="reset.css">
-      <link rel="stylesheet" href="style.css">
-      <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300&display=swap" rel="stylesheet">
-      </head>
-  </head>   
-  <body>
-    <header>
-      <div class="box">
-          <h1><img class="img" src="images/five.jpg"></h1>
-          <nav>
-              <ul>
-                  <li><a href="index.html">Home</a></li>
-                  <li><a href="bosses.html">Bosses</a></li>
-                  <li><a href="buy.html">Where to buy/rent</a></li>
-              </ul>
-          </nav>
-      </div>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Super Bomberman 4 · Pré-venda aberta</title>
+  <meta name="description" content="Super Bomberman 4 chega ao Super Nintendo em 26 de abril. Batalha para até 5 jogadores, 13 montarias, 5 eras e os Quatro Reis Bomber. Garanta o seu na pré-venda.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Super Bomberman 4 · Pré-venda aberta">
+  <meta property="og:description" content="Batalha para até 5 jogadores, 13 montarias, 5 eras e os Quatro Reis Bomber. Garanta o seu na pré-venda.">
+  <meta property="og:image" content="images/banner.webp">
+  <meta property="og:locale" content="pt_BR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0a1240">
+  <link rel="icon" href="images/icon.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="container topo__inner">
+      <a href="#inicio" class="topo__marca">
+        <img src="images/icon.webp" alt="" width="26" height="39">
+        <span>SB4</span>
+      </a>
+      <button class="topo__menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav id="menu" class="topo__nav" aria-label="Principal">
+        <a href="#jogo">O jogo</a>
+        <a href="#historia">História</a>
+        <a href="#montarias">Montarias</a>
+        <a href="#viloes">Vilões</a>
+        <a href="#batalha">Batalha</a>
+        <a href="#edicoes">Edições</a>
+        <a href="#reserva" class="btn btn--pequeno">Reservar</a>
+      </nav>
+    </div>
   </header>
-    <img class="logo" src="images/banner.jpg">
-  <main>
-      <section class="body">
-        <h2 class="titulo">About Super Bomberman 4</h2>
 
-        <img class="icon" src="images/icon.jpg" alt="Boom.">
-        <div class="text-1">  
-          <p>Super Bomberman 4 is a multiplayer action-party video game, developed by Produce and published by Hudson Soft for the Super Famicom, released on April 26, 1996, in Japan.</p>    
-          <p>Part of the <strong>Bomberman</strong> franchise, it is the fourth installment of the Super Bomberman series.</p>
-          <p>The story begins at an unknown time after Super Bomberman 3. Bagular's brain escaped the explosion of his flying saucer and has summoned the Four Bomber Kings and Great Bomber to get revenge on White and Black Bomber. The two, along with other fellow Bombermen, are sent hurtling back in time to fight through different eras and ultimately stop Bagular.</p>
-          <p class="ashes">Turn your friends into ashes with this game!</p>
+  <main>
+    <section id="inicio" class="hero">
+      <div class="container hero__grid">
+        <div class="hero__texto">
+          <p class="selo">Pré-venda aberta</p>
+          <h1 class="hero__logo" id="logo">
+            <img src="images/banner.webp" alt="Super Bomberman 4" width="640" height="336">
+          </h1>
+          <p class="hero__chamada">O cérebro de Bagular sobreviveu. E trouxe reforços de todas as eras da história. Junte seus amigos, espalhe bombas e mande o vilão de volta pro passado.</p>
+
+          <div class="contagem" aria-live="polite">
+            <p class="contagem__titulo">Chega ao Super Nintendo em <strong>26 de abril</strong></p>
+            <div class="contagem__numeros" id="contagem">
+              <div><span data-unidade="dias">--</span><small>dias</small></div>
+              <div><span data-unidade="horas">--</span><small>horas</small></div>
+              <div><span data-unidade="minutos">--</span><small>min</small></div>
+              <div><span data-unidade="segundos">--</span><small>seg</small></div>
+            </div>
           </div>
-      </section>
-      <section class="benefits">
-      <h3 class="titulo-2">Old-school bombing fun</h3>
-      <div class="benefits-cont">  
-        <ul class="list">
-            <li class="itens">The game is very simple, you lay bombs and try to kill the enemies.</li>
-            <li class="itens">The graphics are very good and use the best of the SNES.</li>
-            <li class="itens">You might not want to play again story mode, but you always can play battle mode!</li>
-          </ul><img class="game" src="images/game.jpg">
+
+          <div class="hero__acoes">
+            <a href="#edicoes" class="btn">Garanta o seu</a>
+            <a href="#trailer" class="btn btn--contorno">Ver trailer</a>
+          </div>
+        </div>
+
+        <figure class="hero__arte">
+          <img src="images/five.jpg" alt="Great Bomber e os Quatro Reis Bomber posando no espaço" width="560" height="1079">
+          <figcaption>Fan art: autor desconhecido</figcaption>
+        </figure>
       </div>
-        <div class="video">
-          <iframe width="560" height="315" src="https://www.youtube.com/embed/G0cRXpJaYgQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+    </section>
+
+    <div class="faixa" aria-hidden="true">
+      <div class="faixa__trilho">
+        <span>Até 5 jogadores</span><span>13 montarias</span><span>5 eras</span><span>12 arenas</span><span>Pré-venda aberta</span>
+        <span>Até 5 jogadores</span><span>13 montarias</span><span>5 eras</span><span>12 arenas</span><span>Pré-venda aberta</span>
+      </div>
+    </div>
+
+    <section id="jogo" class="secao">
+      <div class="container">
+        <p class="secao__rotulo">O jogo</p>
+        <h2 class="secao__titulo">Explosão garantida pra galera toda</h2>
+        <p class="secao__intro">O quarto capítulo da série Super Bomberman. Simples de aprender, impossível de largar: coloque bombas, abra caminho e seja o último de pé.</p>
+
+        <div class="recursos">
+          <a class="recurso" href="#batalha">
+            <span class="recurso__num">01</span>
+            <h3>Batalha para até 5</h3>
+            <p>Conecte o Super Multitap e transforme a sala num campo de guerra. Três modos, doze arenas e nenhum amigo a salvo.</p>
+          </a>
+          <a class="recurso" href="#historia">
+            <span class="recurso__num">02</span>
+            <h3>Viagem no tempo</h3>
+            <p>Da pré-história ao hiperespaço: cinco eras, oito fases cada, e um Rei Bomber esperando no fim de cada uma.</p>
+          </a>
+          <a class="recurso" href="#montarias">
+            <span class="recurso__num">03</span>
+            <h3>13 montarias</h3>
+            <p>Derrote inimigos, pegue o ovo que eles deixam e monte neles. Cada criatura tem uma habilidade própria.</p>
+          </a>
+          <a class="recurso" href="#herois">
+            <span class="recurso__num">04</span>
+            <h3>História em dupla</h3>
+            <p>White e Black Bomber lado a lado. Em dupla, um arremessa o outro com a Power Glove até portais de fases bônus secretas.</p>
+          </a>
+        </div>
+
+        <div class="destaque">
+          <img src="images/game.jpg" alt="Capa do cartucho de Super Bomberman 4" width="272" height="498" loading="lazy">
+          <div>
+            <h3>Gráficos que tiram tudo do Super Nintendo</h3>
+            <p>Cenários cheios de detalhe, personagens expressivos e trilha de Jun Chikuma. Desenvolvido pela Produce! e publicado pela Hudson Soft.</p>
+            <a href="#edicoes" class="btn">Ver edições</a>
           </div>
-      </section>      
-    </main>
-    <footer>
-      <img id="bomb" src="images/bomb.jpg">
-      <p class="cp">&copy; Sure Not Copyrighted - 2023</p>
-    </footer>
-  </body>
+        </div>
+      </div>
+    </section>
+
+    <section id="historia" class="secao secao--escura">
+      <div class="container">
+        <p class="secao__rotulo">História</p>
+        <h2 class="secao__titulo">Cinco eras. Um vilão.</h2>
+        <p class="secao__intro">Depois de Super Bomberman 3, o cérebro de Bagular escapou da explosão da nave e convocou os Quatro Reis Bomber e o Great Bomber. Um portal no espaço-tempo joga os heróis na pré-história, e a única saída é atravessar a história inteira.</p>
+
+        <ol class="eras">
+          <li class="era">
+            <span class="era__num">1</span>
+            <h3>Era Primitiva</h3>
+            <p>A pré-história, onde o portal deixa os heróis. Tudo começa aqui.</p>
+          </li>
+          <li class="era">
+            <span class="era__num">2</span>
+            <h3>Era Edo</h3>
+            <p>O Japão feudal do período Edo.</p>
+          </li>
+          <li class="era">
+            <span class="era__num">3</span>
+            <h3>Era Moderna</h3>
+            <p>De volta aos dias de hoje, mas nada está como deveria.</p>
+          </li>
+          <li class="era">
+            <span class="era__num">4</span>
+            <h3>Super Futuro</h3>
+            <p>Um salto para o futuro distante.</p>
+          </li>
+          <li class="era era--final">
+            <span class="era__num">5</span>
+            <h3>Hiperespaço</h3>
+            <p>O confronto final. Todos os chefes e Reis Bomber voltam de uma vez.</p>
+          </li>
+        </ol>
+        <p class="eras__nota">Cada era tem 8 fases: na 7ª você enfrenta um Rei Bomber, e na 8ª, o chefe da era.</p>
+
+        <div id="herois" class="herois">
+          <h3 class="herois__titulo">Heróis</h3>
+          <p class="herois__intro">White e Black Bomber não estão sozinhos. Os amigos foram presos em jaulas pelas fases: liberte todos e eles ajudam a abrir caminho.</p>
+          <ul class="herois__lista">
+            <li style="--cor: #f4f6ff"><span class="herois__ponto"></span><div><strong>White Bomber</strong><small>Jogador 1</small></div></li>
+            <li style="--cor: #3a3f5c"><span class="herois__ponto"></span><div><strong>Black Bomber</strong><small>Jogador 2</small></div></li>
+            <li style="--cor: #3b7bff"><span class="herois__ponto"></span><div><strong>Blue Bomber</strong><small>Aliado</small></div></li>
+            <li style="--cor: #ff4d3d"><span class="herois__ponto"></span><div><strong>Red Bomber</strong><small>Aliado</small></div></li>
+            <li style="--cor: #3ccf5b"><span class="herois__ponto"></span><div><strong>Green Bomber</strong><small>Aliado</small></div></li>
+            <li style="--cor: #ff8a1f"><span class="herois__ponto"></span><div><strong>Orange Bomber</strong><small>Aliado</small></div></li>
+            <li style="--cor: #35d6e0"><span class="herois__ponto"></span><div><strong>Aqua Bomber</strong><small>Aliado</small></div></li>
+            <li style="--cor: #ffd23f"><span class="herois__ponto"></span><div><strong>Gold Bomber</strong><small>Aliado</small></div></li>
+            <li style="--cor: #ff7fc8"><span class="herois__ponto"></span><div><strong>Honey</strong><small>A cowgirl</small></div></li>
+            <li style="--cor: #a87bff"><span class="herois__ponto"></span><div><strong>Kotetsu</strong><small>O samurai</small></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="trailer" class="secao">
+      <div class="container">
+        <p class="secao__rotulo">Trailer</p>
+        <h2 class="secao__titulo">Aperte o play</h2>
+        <div class="video">
+          <iframe src="https://www.youtube.com/embed/G0cRXpJaYgQ" title="Abertura de Super Bomberman 4" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section id="montarias" class="secao secao--escura">
+      <div class="container">
+        <p class="secao__rotulo">Montarias</p>
+        <h2 class="secao__titulo">Quebre o ovo, monte no bicho</h2>
+        <p class="secao__intro">Alguns inimigos deixam um ovo quando são derrotados. Pegue o ovo e monte na criatura para ganhar a habilidade dela. Dá pra guardar até 2 ovos, mas só de um tipo por vez. Cuidado: se a montaria for atingida, ela some.</p>
+
+        <div class="montarias__filtros" role="group" aria-label="Filtrar montarias">
+          <button class="filtro ativo" data-filtro="todas" aria-pressed="true">Todas <span>13</span></button>
+          <button class="filtro" data-filtro="bio" aria-pressed="false">Biológicas <span>6</span></button>
+          <button class="filtro" data-filtro="mec" aria-pressed="false">Mecânicas <span>7</span></button>
+        </div>
+
+        <ul class="montarias">
+          <li class="montaria" data-tipo="bio"><span class="ovo"></span><h3>Triceradops</h3><p>Bomba perfurante: a explosão atravessa vários blocos.</p></li>
+          <li class="montaria" data-tipo="bio"><span class="ovo"></span><h3>Angora</h3><p>Atravessa paredes.</p></li>
+          <li class="montaria" data-tipo="bio"><span class="ovo"></span><h3>Swim</h3><p>Dispara em linha reta em alta velocidade.</p></li>
+          <li class="montaria" data-tipo="bio"><span class="ovo"></span><h3>Haguhagu</h3><p>Destrói todos os blocos da fase com um botão.</p></li>
+          <li class="montaria" data-tipo="bio"><span class="ovo"></span><h3>Crazy Balloon</h3><p>Passa por cima das bombas.</p></li>
+          <li class="montaria" data-tipo="bio"><span class="ovo"></span><h3>Bobo</h3><p>Fogo no máximo.</p></li>
+          <li class="montaria" data-tipo="mec"><span class="ovo"></span><h3>Dogun Jr.</h3><p>Chuta bombas para longe.</p></li>
+          <li class="montaria" data-tipo="mec"><span class="ovo"></span><h3>Ponpon</h3><p>Luva de boxe que soca as bombas.</p></li>
+          <li class="montaria" data-tipo="mec"><span class="ovo"></span><h3>Daruman</h3><p>Velocidade no máximo.</p></li>
+          <li class="montaria" data-tipo="mec"><span class="ovo"></span><h3>Pakkunga</h3><p>Solta uma fileira inteira de bombas.</p></li>
+          <li class="montaria" data-tipo="mec"><span class="ovo"></span><h3>Bomb Tank</h3><p>Atira projéteis grudentos que deixam os inimigos lentos.</p></li>
+          <li class="montaria" data-tipo="mec"><span class="ovo"></span><h3>Gamefurai</h3><p>Ataque kamikaze contra os inimigos.</p></li>
+          <li class="montaria" data-tipo="mec"><span class="ovo"></span><h3>Dancing Clown</h3><p>Atordoa inimigos com notas musicais.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="viloes" class="secao">
+      <div class="container">
+        <p class="secao__rotulo">Vilões</p>
+        <h2 class="secao__titulo">Os Quatro Reis Bomber</h2>
+        <p class="secao__intro">Convocados pelo cérebro de Bagular e liderados pelo Great Bomber. Na história, são chefes. No modo batalha, todos são jogáveis, cada um com um poder especial.</p>
+
+        <ul class="viloes">
+          <li class="vilao">
+            <img src="images/hammer.jpg" alt="Hammer Bomber" width="265" height="300" class="vilao__recorte" loading="lazy">
+            <h3>Hammer Bomber</h3>
+            <p class="vilao__poder">Maça com espinhos</p>
+            <p class="vilao__desc">Estica a maça e faz o adversário atingido derrubar itens.</p>
+          </li>
+          <li class="vilao">
+            <img src="images/lady.webp" alt="Lady Bomber" width="293" height="302" loading="lazy">
+            <h3>Lady Bomber</h3>
+            <p class="vilao__poder">Laser</p>
+            <p class="vilao__desc">Três satélites disparam lasers que derrubam os power-ups de quem é atingido.</p>
+          </li>
+          <li class="vilao">
+            <img src="images/jet.webp" alt="Jet Bomber" width="305" height="310" loading="lazy">
+            <h3>Jet Bomber</h3>
+            <p class="vilao__poder">Investida a jato</p>
+            <p class="vilao__desc">Avança com o jetpack e atropela quem estiver no caminho.</p>
+          </li>
+          <li class="vilao">
+            <img src="images/bazooka.webp" alt="Bazooka Bomber" width="245" height="276" loading="lazy">
+            <h3>Bazooka Bomber</h3>
+            <p class="vilao__poder">Bazuca lança-chamas</p>
+            <p class="vilao__desc">A bazuca presa à mochila solta uma rajada de fogo.</p>
+          </li>
+          <li class="vilao vilao--chefe">
+            <img src="images/great.webp" alt="Great Bomber" width="350" height="300" loading="lazy">
+            <h3>Great Bomber</h3>
+            <p class="vilao__poder">Invencibilidade</p>
+            <p class="vilao__desc">Fica invencível por alguns segundos, mas não pode se mexer.</p>
+          </li>
+        </ul>
+        <p class="viloes__nota">Depois de usar o poder, Jet, Bazooka e Great Bomber ficam enfraquecidos por 10 segundos.</p>
+      </div>
+    </section>
+
+    <section id="batalha" class="secao secao--escura">
+      <div class="container">
+        <p class="secao__rotulo">Modo batalha</p>
+        <h2 class="secao__titulo">Até 5 na mesma tela</h2>
+
+        <div class="modos">
+          <article class="modo">
+            <h3>Battle Royale</h3>
+            <p>O clássico. Partida individual ou em duas equipes, contra amigos ou contra a CPU em três níveis de dificuldade.</p>
+          </article>
+          <article class="modo">
+            <h3>Championship</h3>
+            <p>Sozinho ou em dupla, enfrente os cinco vilões em sequência. Ganhe três rounds por luta. Perdeu uma, acabou.</p>
+          </article>
+          <article class="modo">
+            <h3>Bombermania</h3>
+            <p>Você escolhe quais itens aparecem, quantos de cada e quanta vida cada jogador tem. Perfeito pra equilibrar novatos e veteranos.</p>
+          </article>
+        </div>
+
+        <div class="batalha__grid">
+          <div>
+            <h3 class="batalha__sub">12 arenas</h3>
+            <ul class="arenas">
+              <li>The Classic</li>
+              <li>Fast 'n' Slow</li>
+              <li>Orb-ital Bombardment</li>
+              <li>Don't Push Me</li>
+              <li>School of Hard Shocks</li>
+              <li>Totally Floored</li>
+              <li>Hide and Blow Seek</li>
+              <li>Spinny Slots</li>
+              <li>Seesaw Yeehaw</li>
+              <li>Sartorial Shenanigans</li>
+              <li class="arenas--secreta">Sheer Cart Attack</li>
+              <li class="arenas--secreta">Flag Tag</li>
+            </ul>
+            <p class="batalha__nota">As duas últimas são secretas. Tem arena com aceleradores, orbes que atordoam, buracos, piso cheio de armadilhas, caça-níquel que solta itens e até um item que fantasia você de Honey ou Kotetsu.</p>
+          </div>
+
+          <div>
+            <h3 class="batalha__sub">Cuidado com a caveira</h3>
+            <p class="batalha__nota">Pegou uma caveira? Você ganhou uma "doença". Passe para outro jogador encostando nele, ou pegue outro item para se curar.</p>
+            <ul class="doencas">
+              <li><strong>Pé ligeiro</strong> corre no máximo</li>
+              <li><strong>Pé de chumbo</strong> anda devagar</li>
+              <li><strong>Diarreia</strong> solta bombas sem parar</li>
+              <li><strong>Travado</strong> não solta bombas</li>
+              <li><strong>Fogo mínimo</strong> explosão curtinha</li>
+              <li><strong>Sem freio</strong> não consegue parar</li>
+              <li><strong>Invertido</strong> controles ao contrário</li>
+              <li><strong>Pressa</strong> bombas explodem antes</li>
+              <li><strong>Preguiça</strong> bombas demoram</li>
+              <li><strong>Invisível</strong> some da tela</li>
+              <li><strong>Soluço</strong> derruba itens</li>
+              <li><strong>Troca</strong> troca de lugar com alguém</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="senhas" id="senhas">
+          <div>
+            <h3>Senhas secretas</h3>
+            <p>Digite uma senha de 4 números. Elas funcionam no jogo, e algumas também nesta página.</p>
+            <ul class="senhas__lista">
+              <li><code>7777</code> Golden Bomber: o vencedor fica dourado</li>
+              <li><code>5656</code> Hyper Bomber: poderes sem efeito colateral</li>
+              <li><code>0164</code> Mais montarias no modo batalha</li>
+            </ul>
+          </div>
+          <form class="senhas__form" id="form-senha">
+            <label for="senha">Senha</label>
+            <input type="text" id="senha" inputmode="numeric" maxlength="4" pattern="[0-9]{4}" autocomplete="off" placeholder="____">
+            <button type="submit" class="btn">OK</button>
+            <p class="senhas__resultado" id="senha-resultado" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="edicoes" class="secao">
+      <div class="container">
+        <p class="secao__rotulo">Edições</p>
+        <h2 class="secao__titulo">Escolha sua edição</h2>
+
+        <div class="planos">
+          <article class="plano">
+            <h3>Aluguel</h3>
+            <p class="plano__preco">R$ 9,90 <small>/ semana</small></p>
+            <ul>
+              <li>Cartucho por 7 dias</li>
+              <li>Renove quantas vezes quiser</li>
+              <li>Retire na locadora parceira</li>
+            </ul>
+            <button class="btn btn--contorno" data-edicao="aluguel">Quero alugar</button>
+          </article>
+          <article class="plano plano--destaque">
+            <p class="plano__selo">Mais vendido</p>
+            <h3>Pack Festa</h3>
+            <p class="plano__preco">R$ 349,90</p>
+            <ul>
+              <li>Cartucho Super Bomberman 4</li>
+              <li>Super Multitap para 5 jogadores</li>
+              <li>Pôster exclusivo dos Reis Bomber</li>
+            </ul>
+            <button class="btn" data-edicao="festa">Reservar Pack Festa</button>
+          </article>
+          <article class="plano">
+            <h3>Cartucho</h3>
+            <p class="plano__preco">R$ 249,90</p>
+            <ul>
+              <li>Cartucho Super Bomberman 4</li>
+              <li>Manual colorido</li>
+              <li>Entrega no dia do lançamento</li>
+            </ul>
+            <button class="btn btn--contorno" data-edicao="cartucho">Reservar cartucho</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="reserva" class="secao secao--escura">
+      <div class="container reserva">
+        <div class="reserva__texto">
+          <p class="secao__rotulo">Pré-venda</p>
+          <h2 class="secao__titulo">Reserve o seu</h2>
+          <p>Preencha o formulário e garanta seu exemplar no dia do lançamento. Sem cobrança agora: a gente entra em contato para confirmar.</p>
+
+          <h3 class="reserva__sub">Distribuidores</h3>
+          <table class="tabela">
+            <thead>
+              <tr><th scope="col">País</th><th scope="col">Contato</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Brasil</td><td>(55) 555-5555</td></tr>
+              <tr><td>Estados Unidos</td><td>(1) 111-1111</td></tr>
+              <tr><td>Japão</td><td>(81) 818-8181</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <form class="formulario" id="formulario">
+          <label for="nome">Nome</label>
+          <input type="text" id="nome" name="nome" autocomplete="name" required>
+
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" autocomplete="email" placeholder="seunome@email.com" required>
+
+          <label for="telefone">Telefone</label>
+          <input type="tel" id="telefone" name="telefone" autocomplete="tel" placeholder="(XX) XXXXX-XXXX">
+
+          <label for="edicao">Edição</label>
+          <select id="edicao" name="edicao" required>
+            <option value="festa">Pack Festa · R$ 349,90</option>
+            <option value="cartucho">Cartucho · R$ 249,90</option>
+            <option value="aluguel">Aluguel · R$ 9,90 / semana</option>
+          </select>
+
+          <fieldset>
+            <legend>Como prefere receber?</legend>
+            <label class="opcao"><input type="radio" name="entrega" value="casa" checked> Entrega em casa</label>
+            <label class="opcao"><input type="radio" name="entrega" value="loja"> Retirar na loja</label>
+          </fieldset>
+
+          <label class="opcao"><input type="checkbox" name="novidades" checked> Quero receber novidades por e-mail</label>
+
+          <button type="submit" class="btn">Confirmar reserva</button>
+          <p class="formulario__ok" id="formulario-ok" role="status" hidden></p>
+        </form>
+      </div>
+    </section>
+
+    <section id="faq" class="secao">
+      <div class="container faq">
+        <p class="secao__rotulo">Dúvidas</p>
+        <h2 class="secao__titulo">Perguntas frequentes</h2>
+        <details>
+          <summary>Quantas pessoas podem jogar?</summary>
+          <p>O modo história é para 1 ou 2 jogadores. No modo batalha, até 5 pessoas jogam juntas usando o Super Multitap, que já vem no Pack Festa.</p>
+        </details>
+        <details>
+          <summary>Preciso ter jogado os anteriores?</summary>
+          <p>Não. A história continua depois de Super Bomberman 3, mas tudo é explicado logo no começo. E o modo batalha não tem história nenhuma: é só explosão.</p>
+        </details>
+        <details>
+          <summary>Cadê o Louie?</summary>
+          <p>Ficou de fora desta vez. No lugar dele entram as 13 montarias: você captura os próprios inimigos e monta neles.</p>
+        </details>
+        <details>
+          <summary>Quando a cobrança é feita?</summary>
+          <p>Nenhuma cobrança é feita na reserva. Entramos em contato antes do lançamento para confirmar a forma de pagamento.</p>
+        </details>
+        <details>
+          <summary>Posso alugar antes de comprar?</summary>
+          <p>Pode. O aluguel semanal fica disponível nas locadoras parceiras a partir do dia do lançamento.</p>
+        </details>
+        <details>
+          <summary>E se eu quiser jogar hoje, de verdade?</summary>
+          <p>Fora da brincadeira: o Super Bomberman 4 original saiu só no Japão, em 1996. Em fevereiro de 2026 ele chegou oficialmente ao Ocidente, traduzido, no Super Bomberman Collection da Konami, para Switch, Switch 2, PlayStation 5, Xbox Series e PC.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container rodape__inner">
+      <img src="images/bomb.png" alt="" width="60" height="67">
+      <p>Projeto de estudo feito por fã. Nada é vendido de verdade e nenhum dado do formulário é enviado.<br>Bomberman e Super Bomberman são marcas da Konami. Informações do jogo: Bomberman Wiki, Wikipedia e Hardcore Gaming 101.</p>
+      <a href="primeira-versao/index.html" class="rodape__antiga">Veja minha primeira página web (2023)</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
 </html>
